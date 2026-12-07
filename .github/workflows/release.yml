@@ -17,6 +17,7 @@ jobs:
       - name: Checkout
         uses: Brightspace/third-party-actions@actions/checkout
         with:
+          contents: read
           persist-credentials: false
       - uses: Brightspace/setup-node@main
         with:
