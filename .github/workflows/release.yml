@@ -12,12 +12,12 @@ jobs:
     timeout-minutes: 5
     runs-on: ubuntu-latest
     permissions:
+      contents: read
       id-token: write
     steps:
       - name: Checkout
         uses: Brightspace/third-party-actions@actions/checkout
         with:
-          contents: read
           persist-credentials: false
       - uses: Brightspace/setup-node@main
         with:
