@@ -946,4 +946,13 @@ export class ActivityUsageEntity extends Entity {
 			this.dispose();
 		});
 	}
+
+	hasCreatespaceSource() {
+		return this._entity && this._entity.hasEntityByClass(Classes.activities.createspaceSource);
+	}
+
+	createspaceEntityType() {
+		const entity = this._entity && this._entity.getSubEntityByClass(Classes.activities.createspaceSource);
+		return entity && entity.properties && entity.properties.entityType;
+	}
 }
